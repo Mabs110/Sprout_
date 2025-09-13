@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Contacto - Sprout</title>
+  <link rel="stylesheet" href="styles-formulario.css">
+</head>
+<body>
+  <header role="banner">
+    <div class="menu">
+      <section class="menu-section">
+        <!-- Botón para abrir sidebar lateral -->
+        <button id="sidebar-btn" class="menu-btn" aria-label="Abrir menú lateral">☰</button>
+
+        <!-- Logo -->
+        <a href="index.html">
+          <img src="img/logo=fondo oscuro 2.svg" alt="Logo de Sprout" width="150" class="menu__logo"/>
+        </a>
+
+        <!-- Botón menú responsive (solo en mobile) -->
+        <button id="menu-btn" class="menu-btn mobile-only" aria-label="Abrir menú principal">☰</button>
+      </section>
+
+      <!-- Menú links (desktop y mobile) -->
+      <nav class="menu__arriba" id="menu-links" role="navigation" aria-label="Menú principal">
+        <a href="index.html">Inicio</a>
+        <a href="#">Favoritos</a>
+        <a href="#">Noticias</a>
+        <a href="sprout.html">Sobre nosotros</a>
+        <a href="formulario.html">Contacto</a>
+      </nav>
+
+      <!-- Carrito -->
+      <div class="header__cart">
+        <button id="cart-btn" class="cart-btn" aria-label="Abrir carrito de compras">
+          <img src="img/carrito.webp" alt="Carrito de compras" class="cart-icon">
+          <span id="cart-badge" class="badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main role="main">
+    <h1>Formulario de Contacto</h1>
+    <form action="#" method="post" aria-label="Formulario de contacto">
+
+        <fieldset>
+        <legend>Datos personales</legend>
+        
+        <label for="nombre">Nombre completo: </label>
+        <input type="text" id="nombre" name="nombre" required aria-label="Nombre completo"><br>
+
+        <label for="email">Correo electrónico: </label>
+        <input type="email" id="email" name="email" required aria-label="Correo electrónico"><br>
+
+        <label for="mensaje">Mensaje: </label>
+        <textarea id="mensaje" name="mensaje" rows="3" required aria-label="Escribir mensaje"></textarea>
+      </fieldset>
+
+      <button type="submit" aria-label="Enviar formulario de contacto">Enviar</button>
+    </form>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="pie">
+      <a href="sprout.html"><img src="img/logo=fondo oscuro 2.svg" alt="Logo de Sprout" width="150" class="pie__logo"/></a>
+      <nav class="pie__menu" role="navigation" aria-label="Menú inferior">
+        <a href="index.html">Inicio</a>
+        <a href="#">Favoritos</a>
+        <a href="#">Cocina</a>
+        <a href="#">Limpieza</a>
+        <a href="#">Mascotas</a>
+        <a href="#">Noticias</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
